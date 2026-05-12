@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!--
+      A single fully-transparent path. Required because Android 12+ silently
+      falls back to @mipmap/ic_launcher when windowSplashScreenAnimatedIcon
+      points at a vector with no paths. The launcher icon is a train-on-red
+      adaptive icon, which is exactly the unwanted "first" splash screen.
+    -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M0,0L1,0L1,1L0,1Z" />
+</vector>

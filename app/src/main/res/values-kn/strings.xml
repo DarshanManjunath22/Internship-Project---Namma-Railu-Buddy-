@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ರೈಲು ಬಡ್ಡಿ</string>
+    <string name="login_subtitle">ನಿಮ್ಮ ಸ್ಥಳೀಯ ರೈಲು ಸಂಗಾತಿ</string>
+    <string name="phone_hint">ಫೋನ್ ಸಂಖ್ಯೆ (+91…)</string>
+    <string name="cont">ಮುಂದುವರೆಸಿ</string>
+
+    <string name="welcome_title">ಸ್ವಾಗತ!</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="platform_board">ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಬೋರ್ಡ್</string>
+    <string name="coach_position_guide">ಬೋಗಿಯ ಸ್ಥಾನ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="set_destination_alarm">ಗಮ್ಯಸ್ಥಾನ ಅಲಾರಂ ಹೊಂದಿಸಿ</string>
+    <string name="set_alarm">ಅಲಾರಂ ಹೊಂದಿಸಿ</string>
+    <string name="arm_alarm">ಅಲಾರಂ ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="alarm_hint">ಪರದೆಯು ಆಫ್ ಆಗಿದ್ದರೂ ಅಥವಾ ಮೌನ ಮೋಡ್‌ನಲ್ಲಿದ್ದರೂ ಅಲಾರಂ ಮೊಳಗುತ್ತದೆ. ಹಿನ್ನೆಲೆ ಸ್ಥಳ ಅನುಮತಿ ಬೇಕು.</string>
+
+    <string name="select_district">ನಿಮ್ಮ ಜಿಲ್ಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_station">ನಿಮ್ಮ ನಿಲ್ದಾಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_train">ನಿಮ್ಮ ರೈಲು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="select_destination">ನಿಮ್ಮ ಗಮ್ಯಸ್ಥಾನ ಆಯ್ಕೆಮಾಡಿ</string>
+
+    <string name="alarm_title">🚨 ಗಮ್ಯಸ್ಥಾನ ಸಮೀಪಿಸುತ್ತಿದೆ!</string>
+    <string name="alarm_content">%1$s ನಲ್ಲಿ ಇಳಿಯಲು ಸಿದ್ಧವಾಗಿರಿ</string>
+    <string name="stop_alarm">ಅಲಾರಂ ನಿಲ್ಲಿಸಿ</string>
+</resources>

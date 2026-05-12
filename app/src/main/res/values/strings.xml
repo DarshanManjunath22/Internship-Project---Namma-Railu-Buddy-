@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NammaRailu Buddy</string>
+    <string name="splash_subtitle">Seamless commutes for everyone</string>
+    <string name="login_subtitle">Your local train companion</string>
+    <string name="phone_hint">Phone number (+91…)</string>
+    <string name="cont">Continue</string>
+
+    <string name="welcome_title">Welcome aboard!</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="platform_board">Platform Board</string>
+    <string name="coach_position_guide">Coach Position Guide</string>
+    <string name="set_destination_alarm">Set Destination Alarm</string>
+    <string name="set_alarm">Set Alarm</string>
+    <string name="arm_alarm">Arm Alarm</string>
+    <string name="alarm_hint">The alarm uses geofencing and will trigger even if your screen is off or the phone is in silent mode. Background location permission is required.</string>
+
+    <string name="select_district">Select your District</string>
+    <string name="select_station">Select your Station</string>
+    <string name="select_train">Select your Train</string>
+    <string name="select_destination">Select your Destination</string>
+
+    <string name="alarm_title">🚨 Approaching destination!</string>
+    <string name="alarm_content">Get ready to deboard at %1$s</string>
+    <string name="stop_alarm">Stop Alarm</string>
+</resources>

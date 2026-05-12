@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:id="@+id/tvTrainHeader"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvRoute"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="14sp" android:layout_marginTop="2dp"/>
+        <TextView android:id="@+id/tvLayoutName"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textColor="#666"
+            android:layout_marginTop="6dp"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#EEEEEE"
+            android:padding="12dp">
+            <TextView android:id="@+id/tvDiagram"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="monospace" android:textSize="14sp"/>
+        </HorizontalScrollView>
+
+        <TextView android:id="@+id/tvGeneral"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:textSize="15sp"/>
+        <TextView android:id="@+id/tvLadies"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="15sp"/>
+        <TextView android:id="@+id/tvHandicapped"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="15sp"/>
+        <TextView android:id="@+id/tvLuggage"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="15sp"/>
+        <TextView android:id="@+id/tvReserved"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="15sp"
+            android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>

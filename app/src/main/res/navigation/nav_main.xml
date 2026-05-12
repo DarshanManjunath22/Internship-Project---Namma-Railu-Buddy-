@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nammarailu.buddy.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <fragment
+        android:id="@+id/platformBoardFragment"
+        android:name="com.nammarailu.buddy.ui.platform.PlatformBoardFragment"
+        android:label="@string/platform_board" />
+
+    <fragment
+        android:id="@+id/coachPositionFragment"
+        android:name="com.nammarailu.buddy.ui.coach.CoachPositionFragment"
+        android:label="@string/coach_position_guide" />
+
+    <fragment
+        android:id="@+id/setAlarmFragment"
+        android:name="com.nammarailu.buddy.ui.alarm.SetAlarmFragment"
+        android:label="@string/set_destination_alarm" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nammarailu.buddy.ui.profile.ProfileFragment"
+        android:label="@string/profile" />
+
+</navigation>

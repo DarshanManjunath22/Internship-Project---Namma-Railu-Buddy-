@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.NammaRailuBuddy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/railway_red</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/train_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/railway_red</item>
+    </style>
+
+    <!--
+      Splash theme driven by the AndroidX SplashScreen compat library.
+      On API 24-30 the library paints a window with these attributes; on API 31+
+      the values-v31 override hands the same values to the native SplashScreen API.
+      installSplashScreen() in SplashActivity must be called BEFORE super.onCreate().
+    -->
+    <style name="Theme.NammaRailuBuddy.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/railway_red</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_train_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.NammaRailuBuddy</item>
+    </style>
+
+</resources>

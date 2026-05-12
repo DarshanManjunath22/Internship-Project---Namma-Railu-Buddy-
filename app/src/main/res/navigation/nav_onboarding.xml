@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_onboarding"
+    app:startDestination="@id/districtSelectionFragment">
+
+    <fragment
+        android:id="@+id/districtSelectionFragment"
+        android:name="com.nammarailu.buddy.ui.onboarding.DistrictSelectionFragment"
+        android:label="District">
+        <action android:id="@+id/action_district_to_station"
+            app:destination="@id/stationSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stationSelectionFragment"
+        android:name="com.nammarailu.buddy.ui.onboarding.StationSelectionFragment"
+        android:label="Station">
+        <action android:id="@+id/action_station_to_train"
+            app:destination="@id/trainSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/trainSelectionFragment"
+        android:name="com.nammarailu.buddy.ui.onboarding.TrainSelectionFragment"
+        android:label="Train">
+        <action android:id="@+id/action_train_to_destination"
+            app:destination="@id/destinationSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/destinationSelectionFragment"
+        android:name="com.nammarailu.buddy.ui.onboarding.DestinationSelectionFragment"
+        android:label="Destination" />
+
+</navigation>

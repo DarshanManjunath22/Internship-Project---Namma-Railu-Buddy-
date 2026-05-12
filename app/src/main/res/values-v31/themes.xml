@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12+ (API 31) override for the Splash theme.
+  Configures the mandatory OS-generated splash screen to look identical to our
+  custom SplashActivity layout — same red background, same white train icon — so
+  the OS splash and the Activity render as a single seamless screen.
+-->
+<resources>
+    <!--
+      API 31+ override: feeds the same branded splash values to the native
+      SplashScreen API. SplashActivity has NO setContentView, so this splash
+      is the only visual the user sees from launch until navigation.
+    -->
+    <style name="Theme.NammaRailuBuddy.Splash" parent="Theme.SplashScreen">
+        <item name="android:windowSplashScreenBackground">@color/railway_red</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_train_splash</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/railway_red</item>
+        <item name="postSplashScreenTheme">@style/Theme.NammaRailuBuddy</item>
+    </style>
+</resources>
